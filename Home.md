@@ -1,1 +1,2 @@
-Welcome to the hunter_sandbox wiki!
+http://stackoverflow.com/questions/12862975/statically-link-a-private-library-into-a-public-one-to-hide-symbols?lq=1
+http://stackoverflow.com/questions/10215250/hiding-symbols-in-a-dynamic-library-without-modifying-source-code?rq=1
